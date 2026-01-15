@@ -1,0 +1,383 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{23347D40-C3E5-4E5E-B999-73ED189A6056}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Project2_SK.My.MyApplication</StartupObject>
+    <RootNamespace>Project2_SK</RootNamespace>
+    <AssemblyName>Project2_SK</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Project2_SK.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Project2_SK.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DBUtilitiesMod.vb" />
+    <Compile Include="frmAddCustomer.Designer.vb">
+      <DependentUpon>frmAddCustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminAttendantAdd.Designer.vb">
+      <DependentUpon>frmAdminAttendantAdd.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminAttendantAdd.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminAttendantDelete.Designer.vb">
+      <DependentUpon>frmAdminAttendantDelete.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminAttendantDelete.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminAttendantFlightAdd.Designer.vb">
+      <DependentUpon>frmAdminAttendantFlightAdd.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminAttendantFlightAdd.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminCreateFutureFlights.Designer.vb">
+      <DependentUpon>frmAdminCreateFutureFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminCreateFutureFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdministrationMain.Designer.vb">
+      <DependentUpon>frmAdministrationMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdministrationMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminManageAttendants.Designer.vb">
+      <DependentUpon>frmAdminManageAttendants.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminManageAttendants.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminManagePilots.Designer.vb">
+      <DependentUpon>frmAdminManagePilots.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminManagePilots.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminPilotAdd.Designer.vb">
+      <DependentUpon>frmAdminPilotAdd.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminPilotAdd.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminPilotDelete.Designer.vb">
+      <DependentUpon>frmAdminPilotDelete.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminPilotDelete.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminPilotFlightAdd.Designer.vb">
+      <DependentUpon>frmAdminPilotFlightAdd.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminPilotFlightAdd.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminStatistics.Designer.vb">
+      <DependentUpon>frmAdminStatistics.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminStatistics.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantsFutureFlights.Designer.vb">
+      <DependentUpon>frmAttendantsFutureFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantsFutureFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantsMain.Designer.vb">
+      <DependentUpon>frmAttendantsMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantsMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantsPastFlights.Designer.vb">
+      <DependentUpon>frmAttendantsPastFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantsPastFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantsSelect.Designer.vb">
+      <DependentUpon>frmAttendantsSelect.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantsSelect.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantsUpdate.Designer.vb">
+      <DependentUpon>frmAttendantsUpdate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantsUpdate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBookFlight.Designer.vb">
+      <DependentUpon>frmBookFlight.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmBookFlight.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCustomerFutureFlights.Designer.vb">
+      <DependentUpon>frmCustomerFutureFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCustomerFutureFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCustomerMain.Designer.vb">
+      <DependentUpon>frmCustomerMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCustomerMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCustomerPastFlights.Designer.vb">
+      <DependentUpon>frmCustomerPastFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCustomerPastFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCustomerLogin.Designer.vb">
+      <DependentUpon>frmCustomerLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCustomerLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEmployeeLogin.Designer.vb">
+      <DependentUpon>frmEmployeeLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmEmployeeLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotFutureFlights.Designer.vb">
+      <DependentUpon>frmPilotFutureFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotFutureFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotPastFlights.Designer.vb">
+      <DependentUpon>frmPilotPastFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotPastFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotPick.Designer.vb">
+      <DependentUpon>frmPilotPick.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotPick.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotUpdate.Designer.vb">
+      <DependentUpon>frmPilotUpdate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotUpdate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUpdateCustomer.Designer.vb">
+      <DependentUpon>frmUpdateCustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmUpdateCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUserType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUserType.Designer.vb">
+      <DependentUpon>frmUserType.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GlobalVarMod.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="frmPilotsMain.Designer.vb">
+      <DependentUpon>frmPilotsMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotsMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmAddCustomer.resx">
+      <DependentUpon>frmAddCustomer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminAttendantAdd.resx">
+      <DependentUpon>frmAdminAttendantAdd.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminAttendantDelete.resx">
+      <DependentUpon>frmAdminAttendantDelete.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminAttendantFlightAdd.resx">
+      <DependentUpon>frmAdminAttendantFlightAdd.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminCreateFutureFlights.resx">
+      <DependentUpon>frmAdminCreateFutureFlights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdministrationMain.resx">
+      <DependentUpon>frmAdministrationMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminManageAttendants.resx">
+      <DependentUpon>frmAdminManageAttendants.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminManagePilots.resx">
+      <DependentUpon>frmAdminManagePilots.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminPilotAdd.resx">
+      <DependentUpon>frmAdminPilotAdd.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminPilotDelete.resx">
+      <DependentUpon>frmAdminPilotDelete.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminPilotFlightAdd.resx">
+      <DependentUpon>frmAdminPilotFlightAdd.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminStatistics.resx">
+      <DependentUpon>frmAdminStatistics.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantsFutureFlights.resx">
+      <DependentUpon>frmAttendantsFutureFlights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantsMain.resx">
+      <DependentUpon>frmAttendantsMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantsPastFlights.resx">
+      <DependentUpon>frmAttendantsPastFlights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantsSelect.resx">
+      <DependentUpon>frmAttendantsSelect.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantsUpdate.resx">
+      <DependentUpon>frmAttendantsUpdate.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBookFlight.resx">
+      <DependentUpon>frmBookFlight.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCustomerFutureFlights.resx">
+      <DependentUpon>frmCustomerFutureFlights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCustomerMain.resx">
+      <DependentUpon>frmCustomerMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCustomerPastFlights.resx">
+      <DependentUpon>frmCustomerPastFlights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCustomerLogin.resx">
+      <DependentUpon>frmCustomerLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotFutureFlights.resx">
+      <DependentUpon>frmPilotFutureFlights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotPastFlights.resx">
+      <DependentUpon>frmPilotPastFlights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotPick.resx">
+      <DependentUpon>frmPilotPick.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotsMain.resx">
+      <DependentUpon>frmPilotsMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotUpdate.resx">
+      <DependentUpon>frmPilotUpdate.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUpdateCustomer.resx">
+      <DependentUpon>frmUpdateCustomer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUserType.resx">
+      <DependentUpon>frmUserType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>

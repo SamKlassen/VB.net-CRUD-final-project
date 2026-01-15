@@ -1,0 +1,13 @@
+﻿Public Class frmUserType
+
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles btnPassengerLogin.Click
+        Dim frmCustomerSelect As New frmCustomerLogin
+        frmCustomerSelect.ShowDialog()
+
+    End Sub
+
+    Private Sub btnEmployeeLogin_Click(sender As Object, e As EventArgs) Handles btnEmployeeLogin.Click
+        Dim frmEmployeeLogin As New frmEmployeeLogin
+        frmEmployeeLogin.ShowDialog()
+    End Sub
+End Class
